@@ -1,21 +1,127 @@
+
 {
   "name": "ngabo-text-case-converter",
   "displayName": "Ngabo Text Case Converter",
-  "description": "Convert selected text into different naming formats",
+  "description": "Convert selected text into different naming formats directly in VS Code.",
   "version": "0.0.1",
+  "publisher": "ngabodaniel",
   "engines": {
     "vscode": "^1.150.0"
   },
   "categories": [
     "Other"
   ],
-  "activationEvents": [],
   "main": "./out/extension.js",
+  "activationEvents": [],
   "contributes": {
     "commands": [
       {
-        "command": "ngabo-text-case-converter.helloWorld",
-        "title": "Hello World"
+        "command": "ngabo-text-case-converter.uppercase",
+        "title": "UPPERCASE"
+      },
+      {
+        "command": "ngabo-text-case-converter.lowercase",
+        "title": "lowercase"
+      },
+      {
+        "command": "ngabo-text-case-converter.camelCase",
+        "title": "camelCase"
+      },
+      {
+        "command": "ngabo-text-case-converter.pascalCase",
+        "title": "PascalCase"
+      },
+      {
+        "command": "ngabo-text-case-converter.snakeCase",
+        "title": "snake_case"
+      },
+      {
+        "command": "ngabo-text-case-converter.kebabCase",
+        "title": "kebab-case"
+      },
+      {
+        "command": "ngabo-text-case-converter.constantCase",
+        "title": "CONSTANT_CASE"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "ngabo-text-case-converter.uppercase",
+        "key": "ctrl+shift+u",
+        "when": "editorTextFocus && editorHasSelection"
+      },
+      {
+        "command": "ngabo-text-case-converter.lowercase",
+        "key": "ctrl+shift+l",
+        "when": "editorTextFocus && editorHasSelection"
+      },
+      {
+        "command": "ngabo-text-case-converter.camelCase",
+        "key": "ctrl+shift+c",
+        "when": "editorTextFocus && editorHasSelection"
+      },
+      {
+        "command": "ngabo-text-case-converter.pascalCase",
+        "key": "ctrl+shift+p",
+        "when": "editorTextFocus && editorHasSelection"
+      },
+      {
+        "command": "ngabo-text-case-converter.snakeCase",
+        "key": "ctrl+shift+s",
+        "when": "editorTextFocus && editorHasSelection"
+      },
+      {
+        "command": "ngabo-text-case-converter.kebabCase",
+        "key": "ctrl+shift+k",
+        "when": "editorTextFocus && editorHasSelection"
+      },
+      {
+        "command": "ngabo-text-case-converter.constantCase",
+        "key": "ctrl+shift+e",
+        "when": "editorTextFocus && editorHasSelection"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "submenu": "ngabo-text-case-converter.convertMenu",
+          "group": "navigation"
+        }
+      ],
+      "editor/selection": [
+        {
+          "submenu": "ngabo-text-case-converter.convertMenu",
+          "group": "navigation"
+        }
+      ],
+      "ngabo-text-case-converter.convertMenu": [
+        {
+          "command": "ngabo-text-case-converter.uppercase"
+        },
+        {
+          "command": "ngabo-text-case-converter.lowercase"
+        },
+        {
+          "command": "ngabo-text-case-converter.camelCase"
+        },
+        {
+          "command": "ngabo-text-case-converter.pascalCase"
+        },
+        {
+          "command": "ngabo-text-case-converter.snakeCase"
+        },
+        {
+          "command": "ngabo-text-case-converter.kebabCase"
+        },
+        {
+          "command": "ngabo-text-case-converter.constantCase"
+        }
+      ]
+    },
+    "submenus": [
+      {
+        "id": "ngabo-text-case-converter.convertMenu",
+        "label": "Convert Text"
       }
     ]
   },
