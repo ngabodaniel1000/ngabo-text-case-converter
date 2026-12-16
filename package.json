@@ -3,7 +3,7 @@
   "name": "ngabo-text-case-converter",
   "displayName": "Ngabo Text Case Converter",
   "description": "Convert selected text into different naming formats directly in VS Code.",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "publisher": "ngabodaniel",
   "engines": {
     "vscode": "^1.150.0"
