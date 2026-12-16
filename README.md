@@ -1,71 +1,121 @@
-# ngabo-text-case-converter README
+# Ngabo Text Case Converter
 
-This is the README for your extension "ngabo-text-case-converter". After writing up a brief description, we recommend including the following sections.
+**Convert selected text into different naming conventions directly inside Visual Studio Code.**
+
+Ngabo Text Case Converter is a lightweight VS Code extension designed to help developers quickly transform text into popular naming formats without manually rewriting variable names, function names, class names, or other identifiers.
 
 ## Features
 
-Describe specific features of your extension including screenshots of your extension in action. Image paths are relative to this README file.
+Convert selected text into seven different naming conventions:
 
-For example if there is an image subfolder under your extension project workspace:
+| Format | Example |
+|---|---|
+| UPPERCASE | `HELLOWORLD` |
+| lowercase | `helloworld` |
+| camelCase | `helloWorld` |
+| PascalCase | `HelloWorld` |
+| snake_case | `hello_world` |
+| kebab-case | `hello-world` |
+| CONSTANT_CASE | `HELLO_WORLD` |
 
-\!\[feature X\]\(images/feature-x.png\)
+### 1. Right-Click Menu
 
-> Tip: Many popular extensions utilize animations. This is an excellent way to show off your extension! We recommend short, focused animations that are easy to follow.
+Select any text in your editor, right-click, and choose **Convert Text** to access the available conversion options.
+
+### 2. Keyboard Shortcuts
+
+Convert selected text using keyboard shortcuts.
+
+| Action | Shortcut |
+|---|---|
+| UPPERCASE | `Ctrl + Shift + U` |
+| lowercase | `Ctrl + Shift + L` |
+| camelCase | `Ctrl + Shift + C` |
+| PascalCase | `Ctrl + Shift + P` |
+| snake_case | `Ctrl + Shift + S` |
+| kebab-case | `Ctrl + Shift + K` |
+| CONSTANT_CASE | `Ctrl + Shift + E` |
+
+Note: Shortcuts may conflict with other VS Code commands or extensions. You can customize them in Keyboard Shortcuts.
+
+### 3. Instant Text Replacement
+
+The extension automatically replaces your selected text with the converted result.
+
+No need to copy and paste manually.
+
+## How to Use
+
+1. Open Visual Studio Code.
+2. Open any text-based file.
+3. Select the text you want to convert.
+4. Right-click and select **Convert Text**.
+5. Choose your preferred naming convention.
+
+Alternatively, use the available keyboard shortcuts.
+
+## Example
+
+Original text:
+
+`helloWorldDeveloper`
+
+Possible conversions:
+
+- UPPERCASE: `HELLOWORLDDEVELOPER`
+- lowercase: `helloworlddeveloper`
+- camelCase: `helloWorldDeveloper`
+- PascalCase: `HelloWorldDeveloper`
+- snake_case: `hello_world_developer`
+- kebab-case: `hello-world-developer`
+- CONSTANT_CASE: `HELLO_WORLD_DEVELOPER`
 
 ## Requirements
 
-If you have any requirements or dependencies, add a section describing those and how to install and configure them.
+- Visual Studio Code.
+- No additional runtime dependencies required.
 
-## Extension Settings
+## Extension Commands
 
-Include if your extension adds any VS Code settings through the `contributes.configuration` extension point.
+- `ngabo-text-case-converter.uppercase`
+- `ngabo-text-case-converter.lowercase`
+- `ngabo-text-case-converter.camelCase`
+- `ngabo-text-case-converter.pascalCase`
+- `ngabo-text-case-converter.snakeCase`
+- `ngabo-text-case-converter.kebabCase`
+- `ngabo-text-case-converter.constantCase`
 
-For example:
+## Technologies Used
 
-This extension contributes the following settings:
+- TypeScript
+- Visual Studio Code Extension API
+- Node.js
+- npm
 
-* `myExtension.enable`: Enable/disable this extension.
-* `myExtension.thing`: Set to `blah` to do something.
+## Author
 
-## Known Issues
+**Ngabo Daniel**
 
-Calling out known issues can help limit users opening duplicate issues against your extension.
+Software Developer | Web Developer | AI & ML Enthusiast
+
+- Portfolio: https://ngabodaniel.netlify.app
+- LinkedIn: https://www.linkedin.com/in/ngabo-daniel-3543003b3/
+
+## Feedback and Contributions
+
+Suggestions, bug reports, and contributions are welcome.
 
 ## Release Notes
 
-Users appreciate release notes as you update your extension.
+### 0.0.1
 
-### 1.0.0
+Initial release featuring:
 
-Initial release of ...
-
-### 1.0.1
-
-Fixed issue #.
-
-### 1.1.0
-
-Added features X, Y, and Z.
+- Seven text conversion formats.
+- Right-click context menu integration.
+- Keyboard shortcut support.
+- Automatic selected-text replacement.
 
 ---
 
-## Following extension guidelines
-
-Ensure that you've read through the extensions guidelines and follow the best practices for creating your extension.
-
-* [Extension Guidelines](https://code.visualstudio.com/api/references/extension-guidelines)
-
-## Working with Markdown
-
-You can author your README using Visual Studio Code. Here are some useful editor keyboard shortcuts:
-
-* Split the editor (`Cmd+\` on macOS or `Ctrl+\` on Windows and Linux).
-* Toggle preview (`Shift+Cmd+V` on macOS or `Shift+Ctrl+V` on Windows and Linux).
-* Press `Ctrl+Space` (Windows, Linux, macOS) to see a list of Markdown snippets.
-
-## For more information
-
-* [Visual Studio Code's Markdown Support](http://code.visualstudio.com/docs/languages/markdown)
-* [Markdown Syntax Reference](https://help.github.com/articles/markdown-basics/)
-
-**Enjoy!**
+**Developed by Ngabo Daniel | Danidev**

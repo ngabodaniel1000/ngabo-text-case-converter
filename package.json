@@ -125,6 +125,11 @@
       }
     ]
   },
+  "repository": {
+  "type": "git",
+  "url": "https://github.com/ngabodaniel1000/ngabo-text-case-converter.git"
+},
+"license": "MIT",
   "scripts": {
     "vscode:prepublish": "npm run compile",
     "compile": "tsc -p ./",
