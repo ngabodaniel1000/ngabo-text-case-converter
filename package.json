@@ -184,7 +184,7 @@
   },
 
   "devDependencies": {
-    "@types/vscode": "^1.150.0",
+    "@types/vscode": "1.147.0",
     "@types/mocha": "^10.0.10",
     "@types/node": "24.x",
     "typescript-eslint": "^8.61.1",
