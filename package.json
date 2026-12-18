@@ -3,7 +3,7 @@
   "name": "ngabo-text-case-converter",
   "displayName": "Ngabo Text Case Converter",
   "description": "A developer productivity tool by Ngabo Daniel. Convert selected text into UPPERCASE, lowercase, camelCase, PascalCase, snake_case, kebab-case and CONSTANT_CASE directly in VS Code.",
-  "version": "0.0.4",
+  "version": "0.0.5",
   "publisher": "ngabodaniel",
   "author": "Ngabo Daniel",
   "icon": "images/icon.png",
@@ -41,7 +41,7 @@
   ],
 
   "engines": {
-    "vscode": "^1.150.0"
+    "vscode": "^1.147.0"
   },
 
   "main": "./out/extension.js",
