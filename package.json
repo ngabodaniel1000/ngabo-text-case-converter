@@ -1,4 +1,3 @@
-
 {
   "name": "ngabo-text-case-converter",
   "displayName": "Ngabo Text Case Converter",
@@ -8,11 +7,9 @@
   "author": "Ngabo Daniel",
   "icon": "images/icon.png",
   "license": "MIT",
-
   "categories": [
     "Formatters"
   ],
-
   "keywords": [
     "Ngabo Daniel",
     "Ngabo",
@@ -39,14 +36,11 @@
     "typescript",
     "javascript"
   ],
-
   "engines": {
     "vscode": "^1.147.0"
   },
-
   "main": "./out/extension.js",
   "activationEvents": [],
-
   "contributes": {
     "commands": [
       {
@@ -78,7 +72,6 @@
         "title": "CONSTANT_CASE"
       }
     ],
-
     "keybindings": [
       {
         "command": "ngabo-text-case-converter.uppercase",
@@ -116,7 +109,6 @@
         "when": "editorTextFocus && editorHasSelection"
       }
     ],
-
     "menus": {
       "editor/context": [
         {
@@ -154,7 +146,6 @@
         }
       ]
     },
-
     "submenus": [
       {
         "id": "ngabo-text-case-converter.convertMenu",
@@ -162,18 +153,14 @@
       }
     ]
   },
-
   "repository": {
     "type": "git",
     "url": "https://github.com/ngabodaniel1000/ngabo-text-case-converter.git"
   },
-
   "homepage": "https://github.com/ngabodaniel1000/ngabo-text-case-converter#readme",
-
   "bugs": {
     "url": "https://github.com/ngabodaniel1000/ngabo-text-case-converter/issues"
   },
-
   "scripts": {
     "vscode:prepublish": "npm run compile",
     "compile": "tsc -p ./",
@@ -182,18 +169,16 @@
     "lint": "eslint src",
     "test": "vscode-test"
   },
-
   "devDependencies": {
-    "@types/vscode": "1.147.0",
     "@types/mocha": "^10.0.10",
     "@types/node": "24.x",
-    "typescript-eslint": "^8.61.1",
+    "@types/vscode": "1.146.0",
+    "@vscode/test-cli": "^0.0.15",
+    "@vscode/test-electron": "^3.0.0",
     "eslint": "^10.5.0",
     "typescript": "^6.0.3",
-    "@vscode/test-cli": "^0.0.15",
-    "@vscode/test-electron": "^3.0.0"
+    "typescript-eslint": "^8.61.1"
   },
-
   "overrides": {
     "diff": "^8.0.4",
     "serialize-javascript": "^7.0.6"
